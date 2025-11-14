@@ -1,0 +1,69 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+flutter_export_environment.sh
+
+# Android related
+**/android/**/local.properties
+**/android/**/key.properties
+**/android/**/app/key.jks
+**/android/.gradle/
+**/android/app/*.keystore
+**/android/app/*.jks
+**/android/app/google-services.json
+
+# iOS related
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/App.framework
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/Runner/*.xcworkspace
+
+# Windows
+**/windows/flutter/*
+**/windows/.vs/
+**/windows/CMakeFiles/
+**/windows/runner/GeneratedPluginRegistrant.*
+
+# macOS
+**/macos/Pods/
+**/macos/.symlinks/
+**/macos/Flutter/ephemeral/
+**/macos/Runner/GeneratedPluginRegistrant.*
+
+# Linux
+**/linux/flutter/
+**/linux/CMakeFiles/
+**/linux/runner/GeneratedPluginRegistrant.*
+
+# Web
+**/web/.dart_tool/
+**/web/.firebase/
+
+# VS Code
+.vscode/
+.history/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Logs
+*.log
+
+# Misc
+pubspec.lock
+coverage/
+*.lock
+*.tmp
+*.cache
+.DS_Store
